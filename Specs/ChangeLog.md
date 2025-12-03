@@ -1,0 +1,21 @@
+# Change Log (Specs)
+- 2025-12-03 12:50:00 — Initial creation of /Specs directory and templates.
+- 2025-12-03 12:50:00 — Implemented professional UI redesign for Dental AI MVP; refs REQ-1.0, REQ-2.0, REQ-3.0; includes:
+  - New global CSS with medical/dental teal color scheme
+  - Professional layout with header navigation
+  - Home/dashboard page with feature cards
+  - New appointment form with drag-and-drop image upload and preview
+  - Appointment results page with AI analysis cards showing conditions and confidence levels
+- 2025-12-03 13:15:00 — Implemented patient-friendly recommendations; refs REQ-5.0; includes:
+  - Urgency-based recommendation card (Immediate/Soon/Routine/Healthy)
+  - Clear actionable guidance with "Book Appointment" CTA
+  - Compact probability bars replacing verbose percentage display
+  - Patient-friendly condition descriptions for each dental issue
+- 2025-12-03 14:00:00 — Implemented advanced multi-model dental analysis; refs REQ-6.0; includes:
+  - ROI/circle detection module (OpenCV) for doctor's markings
+  - YOLO-based tooth detection with FDI numbering system
+  - Multi-model analysis pipeline in dental-ai-service
+  - Per-region analysis for marked areas
+  - Enhanced API endpoints (/analyze, /detect-markings, /detect-teeth, /analyze-region)
+  - Frontend updates to display marked regions and tooth detection results
+
